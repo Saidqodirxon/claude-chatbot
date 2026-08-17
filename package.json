@@ -1,0 +1,13 @@
+{
+  "name": "taskbot",
+  "version": "1.0.0",
+  "description": "Personal task chatbot over Telegram, backed by the local Claude Code CLI (real Anthropic usage).",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "playwright-core": "^1.60.0"
+  }
+}

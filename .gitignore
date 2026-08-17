@@ -1,0 +1,9 @@
+node_modules/
+package-lock.json
+.env
+ecosystem.config.js
+sessions.json
+usage_state.json
+folders.json
+activity.json
+attachments/
