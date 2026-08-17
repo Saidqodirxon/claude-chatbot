@@ -18,6 +18,7 @@ Bot Claude Code'ni **to'liq avtonom** (`dontAsk` — hech narsa so'ramasdan) rej
 
 - Telegram orqali Claude Code sessiyalarini boshqarish (`/new`, `/sessions`, `/resume`)
 - Bir nechta ishchi papka orasida almashish (`/setdir`, `/dirs`)
+- Oddiy Ubuntu/server buyruqlarini (`ls`, `cp`, `mv`, `mkdir`, `systemctl`, `git`, `apt`, `pm2` va h.k.) hech narsa so'ramasdan, to'liq avtonom bajaradi — system prompt orqali shunga ruxsat berilgan (yuqoridagi ogohlantirishga qarang)
 - Fayl/papka o'chirishda "to'g'ridan-to'g'ri `rm`" o'rniga avval `trash`ga ko'chirish qoidasi (tasodifiy o'chirishni qaytarish mumkin bo'lishi uchun) — Claude'ga system prompt orqali beriladi
 - Claude usage kuzatuvi, oddiy holat/health-check xabarlari
 
